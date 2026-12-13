@@ -1,0 +1,12 @@
+# Visual Studio files
+.vs/
+**/.vs/
+
+# Build folders
+bin/
+obj/
+
+# Other temporary files
+.idea/
+*.user
+*.suo
